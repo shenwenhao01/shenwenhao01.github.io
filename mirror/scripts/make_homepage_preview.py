@@ -72,7 +72,8 @@ def background(task, caption, label, accent, tint):
     draw.text((46, 29), task, font=title_font, fill=accent)
     draw.rounded_rectangle((22, 434, 938, 578), radius=22, fill=tint)
     draw.text((46, 445), label, font=label_font, fill=accent)
-    lines = wrap(caption, draw, caption_font, 868)
+    # Leave the lower-right area clear for the website's playback control.
+    lines = wrap(caption, draw, caption_font, 700)
     if len(lines) > 2:
         raise ValueError("Caption exceeds the two-line thumbnail layout.")
     for index, line in enumerate(lines):
