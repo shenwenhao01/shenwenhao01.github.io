@@ -2,7 +2,7 @@
 
 The published page uses the author list supplied by Wenhao Shen.
 AAAI 2027 acceptance was confirmed by the author on December 1, 2026.
-Original files are unchanged. Web videos preserve the full sequence, timestamps and frame rate;
+Original files are unchanged. Gallery videos preserve the full sequence, timestamps and frame rate;
 they use H.264/yuv420p at 900 x 720 with faststart, no cropping and no image filters.
 
 ## Authoritative research sources
@@ -27,6 +27,15 @@ they use H.264/yuv420p at 900 x 720 with faststart, no cropping and no image fil
 | `mirror_paper/figs/m2t_res.pdf` | `assets/figures/m2t.webp` | 2041 x 1735 |
 
 ## Video derivatives
+
+The homepage, publication listings and project gallery also use `assets/videos/homepage-preview.mp4`
+and its first-scene poster `assets/posters/homepage-preview.jpg`. This 960 x 600, 30 fps,
+13.03-second H.264/yuv420p preview is composed with `scripts/make_homepage_preview.py`.
+T2M sample 18 plays twice (6.4 seconds), followed by M2T sample 002217_mesh once
+(6.63 seconds), at their original speed. Task labels, the exact input prompt and
+the exact MIRROR prediction come from `data/content.json`. Only surrounding white
+margins are trimmed using a common bound over all frames; the motion and floor
+remain visible. The preview has faststart metadata and no audio.
 
 The page uses 26 MIRROR generation clips, nine motion understanding clips and five comparison groups (IDs 11, 15, 100_3, 16 and 99).
 These reference 45 distinct web videos and their 45 posters. Unused baseline derivatives and their data mappings were removed with author approval; original research videos remain in the local source archive.

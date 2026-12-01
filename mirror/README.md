@@ -22,6 +22,9 @@ nofollow` header applies only to local preview, not the published HTML.
   benchmark values and inference timings.
 - After template or data edits, run `node mirror/scripts/render.mjs` to update
   `index.html`. Commit both the source and generated HTML.
+- Run `python3 mirror/scripts/make_homepage_preview.py` to regenerate the compact
+  T2M/M2T publication preview and poster. This uses Pillow, imageio-ffmpeg and a
+  local TrueType font (override with `MIRROR_PREVIEW_FONT` if needed).
 
 The HTML contains 26 text-to-motion examples, nine motion-to-text examples, five
 three-model comparison groups, both full benchmark tables, authors and figures.

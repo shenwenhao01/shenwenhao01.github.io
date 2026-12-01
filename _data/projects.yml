@@ -6,9 +6,9 @@
   venue: AAAI
   year: 2027
   url: /mirror/
-  image: /mirror/assets/posters/t2m/ours/11.jpg
-  image_alt: "MIRROR generates a person walking away while glancing back, from a text description."
-  video: /mirror/assets/videos/t2m/ours/11.mp4
+  image: /mirror/assets/posters/homepage-preview.jpg
+  image_alt: "MIRROR preview: text-to-motion jumping jacks with the input prompt, followed by motion-to-text swimming with the generated description."
+  video: /mirror/assets/videos/homepage-preview.mp4
 - id: dancehmr
   title: DanceHMR
   description: "Hand-aware whole-body human mesh recovery from monocular videos."

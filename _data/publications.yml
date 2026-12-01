@@ -7,10 +7,11 @@
   type: published
   selected: true
   project: /mirror/
-  image: /mirror/assets/posters/t2m/ours/11.jpg
-  image_alt: "MIRROR generates a person walking away while glancing back, from a text description."
-  image_source: /mirror/assets/posters/t2m/ours/11.jpg
-  video: /mirror/assets/videos/t2m/ours/11.mp4
+  image: /mirror/assets/posters/homepage-preview.jpg
+  image_alt: "MIRROR preview: text-to-motion jumping jacks with the input prompt, followed by motion-to-text swimming with the generated description."
+  image_source: /mirror/assets/videos/homepage-preview.mp4
+  video: /mirror/assets/videos/homepage-preview.mp4
+  video_note: "13-second preview: T2M sample 18 plays twice, followed by M2T sample 002217_mesh once. Exact input prompt and MIRROR prediction are overlaid; source motion timing is preserved."
 
 - id: dancehmr
   title: "DanceHMR: Hand-Aware Whole-Body Human Mesh Recovery from Monocular Videos"
