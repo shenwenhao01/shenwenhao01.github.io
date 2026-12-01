@@ -7,9 +7,10 @@
   type: published
   selected: true
   project: /mirror/
-  image: /mirror/assets/figures/method.webp
-  image_alt: "MIRROR combines motion-internalized latent reasoning and reciprocal on-policy training for unified motion generation and understanding."
-  image_source: /mirror/assets/figures/method.webp
+  image: /mirror/assets/posters/t2m/ours/11.jpg
+  image_alt: "MIRROR generates a person walking away while glancing back, from a text description."
+  image_source: /mirror/assets/posters/t2m/ours/11.jpg
+  video: /mirror/assets/videos/t2m/ours/11.mp4
 
 - id: dancehmr
   title: "DanceHMR: Hand-Aware Whole-Body Human Mesh Recovery from Monocular Videos"
