@@ -45,7 +45,8 @@ synchronization. Playback errors retain an Open video fallback.
 
 The user-supplied seven authors and three affiliations are configured with
 `anonymous: false`. Paper/code URLs and BibTeX remain unset and their controls
-stay hidden. No conference acceptance is inferred. The supplied manuscript PDFs
+stay hidden. Acceptance at AAAI 2027 was confirmed by the author on December 1,
+2026; venue, year and accepted status are recorded in the JSON. The supplied manuscript PDFs
 are AAAI author-kit templates, not the final MIRROR paper.
 
 The root `.gitignore` allows the static page, assets, data, maintenance scripts

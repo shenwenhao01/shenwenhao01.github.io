@@ -68,6 +68,9 @@ const relativeResults = [
 ];
 const values = {
   TITLE: escape(content.paper.title.replace(/^MIRROR:\s*/, '')),
+  VENUE: content.paper.venue && content.paper.year
+    ? `<p class="paper-venue">${escape(content.paper.venue)} ${escape(content.paper.year)}</p>`
+    : '',
   AUTHORS: content.paper.authors.length
     ? `<p class="paper-authors">${content.paper.authors.map(author => `<span class="paper-author">${author.url ? `<a href="${escape(author.url)}" target="_blank" rel="noopener noreferrer">${escape(author.name)}</a>` : escape(author.name)}<sup>${author.affiliations.map(escape).join(',')}</sup></span>`).join(' ')}</p>`
     : '',

@@ -273,6 +273,7 @@ body{background:var(--dark-bg);color:var(--dark-text);font-family:Inter,-apple-s
 .wordmark{font-size:19px;font-weight:650;letter-spacing:-.04em}
 .hero{position:relative;isolation:isolate;padding:50px 0 48px;background:linear-gradient(115deg,#f9f8fc 0%,#faf9fc 48%,#f8fafc 100%);border-bottom:1px solid #f0eef4}
 .hero::before{content:"";position:absolute;z-index:-1;pointer-events:none;top:-70px;left:0;right:0;height:70px;background:inherit}
+.paper-venue{display:inline-block;margin-bottom:20px;padding:6px 16px;border:1px solid #e6ddef;border-radius:24px;background:#f1ecf8;color:var(--accent);font-size:14px;font-weight:600;line-height:1.5;letter-spacing:.025em}
 .hero h1{display:flex;align-items:center;justify-content:center;gap:.18em;font-size:88px;font-weight:700;line-height:1.08;letter-spacing:-.055em}
 .mirror-emoji{flex-shrink:0;font-family:"Apple Color Emoji","Segoe UI Emoji","Noto Color Emoji",sans-serif;font-size:.64em;font-weight:400;line-height:1;letter-spacing:0}
 .mirror-logotype{display:inline-block;font-family:Inter,-apple-system,BlinkMacSystemFont,sans-serif;font-weight:690;letter-spacing:-.06em;line-height:1.08;background:linear-gradient(110deg,#533876 8%,#8860b0 52%,#638bb9 100%);background-clip:text;-webkit-background-clip:text;color:transparent;-webkit-text-fill-color:transparent}

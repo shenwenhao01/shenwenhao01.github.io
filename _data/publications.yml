@@ -1,4 +1,16 @@
 # Keep newest publications first. Selected entries also appear on the homepage.
+- id: mirror
+  title: "MIRROR: Motion-Internalized Reasoning with Reciprocal On-Policy Reinforcement for Unified Motion Generation and Understanding"
+  authors: "Wenhao Shen, Hao Wang, Nanjie Yao, Shanshan Zhao, Qing-Guo Chen, Weihua Luo, Guosheng Lin."
+  venue: AAAI
+  year: 2027
+  type: published
+  selected: true
+  project: /mirror/
+  image: /mirror/assets/figures/method.webp
+  image_alt: "MIRROR combines motion-internalized latent reasoning and reciprocal on-policy training for unified motion generation and understanding."
+  image_source: /mirror/assets/figures/method.webp
+
 - id: dancehmr
   title: "DanceHMR: Hand-Aware Whole-Body Human Mesh Recovery from Monocular Videos"
   authors: "Wenhao Shen*, Ming Zhou*, Hengyuan Zhang, Siyuan Bian, Youjiang Xu, Yuan Zhang."

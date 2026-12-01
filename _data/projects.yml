@@ -3,7 +3,8 @@
   title: MIRROR
   emoji: "🪞"
   description: "Unified human motion generation and understanding through latent reasoning and reciprocal training."
-  year: 2026
+  venue: AAAI
+  year: 2027
   url: /mirror/
   image: /mirror/assets/posters/t2m/ours/11.jpg
   image_alt: "MIRROR generates a person walking away while glancing back, from a text description."

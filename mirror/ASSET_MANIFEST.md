@@ -1,6 +1,7 @@
 # MIRROR asset manifest
 
 The published page uses the author list supplied by Wenhao Shen.
+AAAI 2027 acceptance was confirmed by the author on December 1, 2026.
 Original files are unchanged. Web videos preserve the full sequence, timestamps and frame rate;
 they use H.264/yuv420p at 900 x 720 with faststart, no cropping and no image filters.
 
