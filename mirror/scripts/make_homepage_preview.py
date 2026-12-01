@@ -85,8 +85,8 @@ def main():
     generation = next(s for s in CONTENT["t2m"] if s["id"] == "18")
     understanding = next(s for s in CONTENT["m2t"] if s["id"] == "002217_mesh")
     scenes = [
-        (generation["methods"]["ours"], "text2motion", generation["prompt"], "Prompt", "#7956a5", "#f1ecf8", 2),
-        (understanding["media"], "motion2text", understanding["prediction"], "Generated text", "#527fa8", "#edf3fa", 1),
+        (generation["methods"]["ours"], "Text2Motion", generation["prompt"], "Prompt", "#7956a5", "#f1ecf8", 2),
+        (understanding["media"], "Motion2Text", understanding["prediction"], "Generated text", "#527fa8", "#edf3fa", 1),
     ]
     VIDEO.parent.mkdir(parents=True, exist_ok=True)
     POSTER.parent.mkdir(parents=True, exist_ok=True)
